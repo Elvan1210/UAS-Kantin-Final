@@ -1,0 +1,13 @@
+# Laravel
+
+backend/vendor
+
+backend/.env
+
+backend/storage/
+
+# Next.js (untuk nanti)
+
+frontend/node_modules
+
+frontend/.next

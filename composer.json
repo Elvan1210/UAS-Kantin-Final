@@ -1,0 +1,6 @@
+{
+    "require": {
+        "mongodb/laravel-mongodb": "^5.5",
+        "laravel/sanctum": "^4.2"
+    }
+}
